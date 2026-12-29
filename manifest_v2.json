@@ -1,0 +1,48 @@
+{
+  "item": {
+    "id": "com.leshimeiwei.shark2",
+    "restype": "quick_app",
+    "name": "饥饿鲨2",
+    "description": "在腕上重温经典深海猎食冒险！控制鲨鱼自由游动、捕食鱼群、积累连吃倍率并成长，探索海域、寻找隐藏宝物。超还原经典玩法，支持点触和固定摇杆，单击游动、近海面双击跳跃、长按冲刺。针对手表和胶囊屏分别适配。\n\n0.3.5：REDMI Watch 6、小米手环9、10、11标准版已通过真机测试。免费分享，动图为实际程序模拟演示。\n\n非官方腕上适配版本，原作相关权利归原权利人所有，本次免费公开分发已获授权，不代表官方发行。",
+    "preview": [
+      "media/poster1.jpg",
+      "media/poster2.jpg",
+      "media/demo_watch6.gif",
+      "media/demo_band9.gif",
+      "media/demo_band10_11.gif",
+      "media/copyright.jpg"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "leshimeiwei",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "0.3.5",
+      "file_name": "downloads/Shark2_Watch6_432x514_0.3.5.rpk",
+      "versionCode": 8
+    },
+    "xmb10": {
+      "version": "0.3.5",
+      "file_name": "downloads/Shark2_Band10_11_212x520_0.3.5.rpk",
+      "versionCode": 8
+    },
+    "xmb11": {
+      "version": "0.3.5",
+      "file_name": "downloads/Shark2_Band10_11_212x520_0.3.5.rpk",
+      "versionCode": 8
+    },
+    "xmb9": {
+      "version": "0.3.5",
+      "file_name": "downloads/Shark2_Band9_192x490_0.3.5.rpk",
+      "versionCode": 8
+    }
+  },
+  "ext": {}
+}
